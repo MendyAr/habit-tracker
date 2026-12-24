@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.HabitTracker" parent="Base.Theme.HabitTracker">
+    <style name="Theme.Lighter" parent="Base.Theme.Lighter">
         <item name="android:windowLightStatusBar">@bool/light_system_bars</item>
     </style>
 </resources>

@@ -36,8 +36,8 @@ jobs:
         run: |
           version=$(grep '^VERSION_NAME=' gradle.properties | cut -d= -f2)
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk "dist/HabitTracker-v${version}-build${GITHUB_RUN_NUMBER}.apk"
-          cp app/build/outputs/apk/debug/app-debug.apk "dist/HabitTracker-v${version}-build${GITHUB_RUN_NUMBER}-debug.apk"
+          cp app/build/outputs/apk/release/app-release.apk "dist/Lighter-v${version}-build${GITHUB_RUN_NUMBER}.apk"
+          cp app/build/outputs/apk/debug/app-debug.apk "dist/Lighter-v${version}-build${GITHUB_RUN_NUMBER}-debug.apk"
 
       - name: Upload APKs
         uses: actions/upload-artifact@v7

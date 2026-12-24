@@ -32,7 +32,7 @@ object DuplicateDialog {
     }
 
     private fun show(activity: Activity, habit: Habit, message: String, confirm: Int, onLog: () -> Unit, onCancel: () -> Unit): AlertDialog =
-        AlertDialog.Builder(activity, R.style.Theme_HabitTracker_Dialog)
+        AlertDialog.Builder(activity, R.style.Theme_Lighter_Dialog)
             .setTitle(R.string.duplicate_title)
             .setMessage(message)
             .setPositiveButton(confirm) { _, _ -> onLog() }
