@@ -251,7 +251,7 @@ class LogActivity : Activity() {
             setPadding(pad, pad / 2, pad, 0)
             addView(field)
         }
-        dialog = AlertDialog.Builder(this, R.style.Theme_HabitTracker_Dialog)
+        dialog = AlertDialog.Builder(this, R.style.Theme_Lighter_Dialog)
             .setTitle(R.string.picker_add_title)
             .setView(box)
             .setPositiveButton(R.string.add) { _, _ ->
@@ -373,7 +373,7 @@ class LogActivity : Activity() {
     private fun askAboutLongSession(long: Outcome.LongRunning) {
         if (finishing) return
         val app = applicationContext
-        dialog = AlertDialog.Builder(this, R.style.Theme_HabitTracker_Dialog)
+        dialog = AlertDialog.Builder(this, R.style.Theme_Lighter_Dialog)
             .setTitle(R.string.long_running_title)
             .setMessage(
                 getString(R.string.long_running_message, long.habit.name, Formats(this).duration((long.now - long.session.timestamp) / 60_000.0)),

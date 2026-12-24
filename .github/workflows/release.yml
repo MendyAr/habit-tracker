@@ -86,8 +86,8 @@ jobs:
           apksigner=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)apksigner
           "$apksigner" verify --print-certs app/build/outputs/apk/release/app-release.apk
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk "dist/HabitTracker-v${version}.apk"
-          (cd dist && sha256sum "HabitTracker-v${version}.apk" > "HabitTracker-v${version}.apk.sha256")
+          cp app/build/outputs/apk/release/app-release.apk "dist/Lighter-v${version}.apk"
+          (cd dist && sha256sum "Lighter-v${version}.apk" > "Lighter-v${version}.apk.sha256")
           # Release notes: the CHANGELOG section of this version.
           awk -v v="$version" '
             $0 ~ "^## \\[" v "\\]" {on=1; next}
@@ -103,9 +103,9 @@ jobs:
         run: |
           version="${{ steps.version.outputs.name }}"
           gh release create "v${version}" \
-            "dist/HabitTracker-v${version}.apk" \
-            "dist/HabitTracker-v${version}.apk.sha256" \
+            "dist/Lighter-v${version}.apk" \
+            "dist/Lighter-v${version}.apk.sha256" \
             --target "$RELEASE_SHA" \
-            --title "Habit Tracker v${version}" \
+            --title "Lighter v${version}" \
             --notes-file dist/notes.md \
             --latest

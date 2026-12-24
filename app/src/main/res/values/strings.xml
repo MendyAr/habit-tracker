@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Habit Tracker</string>
+    <string name="app_name">Lighter</string>
 
     <!-- Log confirmation -->
     <string name="logged_label">%1$s · %2$s</string>
@@ -231,7 +231,7 @@
     <string name="tour_add_title">Add a Habit</string>
     <string name="tour_add_text">In the habit list, tap + at the top. Give it a name, an icon (or your own image) and a colour, and choose Count or Duration.</string>
     <string name="tour_log_title">Log From Your Home Screen</string>
-    <string name="tour_log_text">In a habit\'s settings, tap Add One-Tap Widget, or add Habit Tracker from your launcher\'s widget list. A tap on the widget logs the habit and shows a quick confirmation. In the app, the + next to a habit logs it too.</string>
+    <string name="tour_log_text">In a habit\'s settings, tap Add One-Tap Widget, or add Lighter from your launcher\'s widget list. A tap on the widget logs the habit and shows a quick confirmation. In the app, the + next to a habit logs it too.</string>
     <string name="tour_triggers_title">What Set It Off?</string>
     <string name="tour_triggers_text">After you log a habit like smoking, tap what set it off, such as Coffee or Stress, or + Add your own. It\'s only a suggestion: skip it or ignore it. The statistics show which triggers come up most.</string>
     <string name="tour_duration_title">Duration Trackers</string>
@@ -359,7 +359,7 @@
     <string name="home_screen">Home Screen</string>
     <string name="add_widget">Add One-Tap Widget</string>
     <string name="pin_unsupported">Your launcher doesn\'t support this</string>
-    <string name="add_widget_from_launcher">To add a widget, touch &amp; hold an empty spot on your home screen, tap Widgets and drag Habit Tracker onto it</string>
+    <string name="add_widget_from_launcher">To add a widget, touch &amp; hold an empty spot on your home screen, tap Widgets and drag Lighter onto it</string>
     <string name="delete_habit">Delete Habit</string>
     <string name="delete_habit_title">Delete “%1$s”?</string>
     <plurals name="delete_habit_message">

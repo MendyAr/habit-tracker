@@ -16,7 +16,7 @@ the release workflow:
 - runs the unit tests and builds the minified release APK,
 - verifies its signature with `apksigner`,
 - creates the tag `v<VERSION_NAME>` and a GitHub release with
-  `HabitTracker-v<VERSION_NAME>.apk` and its SHA-256 checksum.
+  `Lighter-v<VERSION_NAME>.apk` and its SHA-256 checksum.
 
 Re-running the workflow for an already released version does nothing.
 It can also be started by hand (*Actions → Release → Run workflow*).

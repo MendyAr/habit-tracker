@@ -1,11 +1,15 @@
 # Notes for AI coding agents (and humans picking this up)
 
-Handoff file: everything needed to continue work on Habit Tracker without the
+Handoff file: everything needed to continue work on Lighter without the
 original session. Read this first, then `docs/ARCHITECTURE.md` and `CONTRIBUTING.md`.
 
 ## State (2026-11)
 
 - Latest release: **v2.1.0** (versionCode 6), published from `main` (#26–#33 done).
+- The app was called **Habit Tracker** up to v2.1.0; the owner renamed it to **Lighter** on 2026-12-24
+  (app name, APK names, themes, GitHub repo). The application id / package `io.github.mendyar.habittracker`,
+  the intent actions and the key alias `habittracker` keep the old name on purpose: changing them would
+  break updates over existing installs, or their home-screen icons and widgets.
 - `main` is the default branch. Work on a feature branch and open a PR to `main`.
 - Open work: none planned beyond Dependabot (see *Roadmap* below); new ideas go in GitHub issues.
 - The app creates **widgets only** (#32); never re-add icon pinning without asking the owner.

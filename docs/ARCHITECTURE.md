@@ -1,6 +1,6 @@
 # Architecture
 
-Habit Tracker is a small app with one hard requirement: **tapping an icon on the
+Lighter is a small app with one hard requirement: **tapping an icon on the
 home screen must record a timestamp without taking the user anywhere.** Most of
 the design follows from that and from supporting Android 5.0 (2014) onwards.
 
@@ -39,7 +39,7 @@ io.github.mendyar.habittracker
 habit widget (or a habit icon pinned by an older version)
         │  io.github.mendyar.habittracker.action.LOG (+ habit id, + the widget's source bounds)
         ▼
-LogActivity  (Theme.HabitTracker.Log: translucent, no window animation, no preview,
+LogActivity  (Theme.Lighter.Log: translucent, no window animation, no preview,
              own task affinity, excludeFromRecents, noHistory)
         │ 1. insert entry on the I/O thread (or ask "Log Again?" right after one;
         │    duration habits follow data/Sessions)

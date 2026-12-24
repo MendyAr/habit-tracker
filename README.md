@@ -1,4 +1,4 @@
-# Habit Tracker
+# Lighter
 
 **Tap a widget to count a habit, without leaving your home screen.**
 
@@ -6,10 +6,10 @@ A minimalist Android app. Each habit you track (smoking, water, walks, sleep,
 meditation…) gets its own home-screen widget. Tap it and a timestamp is recorded,
 confirmed by a short animation in the middle of the screen that shows the habit and
 today's count, and you stay where you were.
-The Habit Tracker app icon opens the app: your habits and their statistics.
+The Lighter app icon opens the app: your habits and their statistics.
 
-[![CI](https://github.com/MendyAr/habit-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/MendyAr/habit-tracker/actions/workflows/ci.yml)
-[![Latest release](https://img.shields.io/github/v/release/MendyAr/habit-tracker)](https://github.com/MendyAr/habit-tracker/releases/latest)
+[![CI](https://github.com/MendyAr/Lighter/actions/workflows/ci.yml/badge.svg)](https://github.com/MendyAr/Lighter/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/MendyAr/Lighter)](https://github.com/MendyAr/Lighter/releases/latest)
 ![Android 5.0+](https://img.shields.io/badge/Android-5.0%2B-3DDC84)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -25,23 +25,24 @@ The Habit Tracker app icon opens the app: your habits and their statistics.
 
 ## Download
 
-Get **`HabitTracker-vX.Y.Z.apk`** from the
-[latest release](https://github.com/MendyAr/habit-tracker/releases/latest)
+Get the **`.apk`** file from the
+[latest release](https://github.com/MendyAr/Lighter/releases/latest)
 and open it on your phone. Allow your browser or file manager to *install unknown
 apps* if Android asks. It runs on **Android 5.0 (2014) and newer** and is ready to
 use right after installation, with no account, setup or permissions.
 
-To update, install the newer APK over the old one; your data stays.
+To update, install the newer APK over the old one; your data stays. Lighter was
+called *Habit Tracker* up to v2.1.0 and updates over it the same way.
 
 ## How to use
 
 | Do this | To |
 | --- | --- |
-| **Tap** the Habit Tracker app icon | Open the app: the list of your habits, or the statistics of your only habit. The app icon never logs anything by itself. |
+| **Tap** the Lighter app icon | Open the app: the list of your habits, or the statistics of your only habit. The app icon never logs anything by itself. |
 | In the list, **+** at the top | Add a habit: name it, pick an icon and a colour. Tap a habit for its statistics, or its own **+** to log it. |
 | **Long-press** the app icon | Jump to *New Habit* or to a habit's statistics (Android 7.1+). |
 | In a habit's settings → *Add One-Tap Widget* | Give the habit its own widget (the app offers it right after you create a habit). **Tapping it logs that habit**: a check pops up with today's count, and you stay on your home screen. Pick its size (1 × 1 to 4 × 4), confirm, and you're taken to the home screen to see it. Touch & hold it to resize it any time. Each habit can have one; if it's already there, the app says so. |
-| Your launcher's widget list → *Habit Tracker* | The same widget, placed by hand (the only way before Android 8): it asks which habit to show. |
+| Your launcher's widget list → *Lighter* | The same widget, placed by hand (the only way before Android 8): it asks which habit to show. |
 
 Widgets are a soft, see-through panel that sits well on any wallpaper (on Android
 12 and newer in your phone's wallpaper colours, and dark in the dark theme), with
@@ -165,7 +166,7 @@ and counting each day at most once) keep "every day at 8:00" at exactly 100%.
   touch & hold its preview in the launcher's dialog and drop it where you want it,
   instead of tapping *Add*.
 - **"Does anything open when I tap?"** To show the confirmation in the middle of
-  the screen, a widget tap starts a window. Habit Tracker's window is completely
+  the screen, a widget tap starts a window. Lighter's window is completely
   transparent, has no open or close animation, and closes itself after the
   confirmation, so you only ever see your home screen.
 - **Why doesn't the app icon log?** So that nothing is ever logged without you
